@@ -1,13 +1,15 @@
 {
   "name": "dsh-ego-google-search",
-  "version": "1.0.0",
-  "description": "Google web search through the local ego-browser, registered as the default DeepSeek Harness search provider.",
+  "version": "2.0.0",
+  "description": "Multi-engine web search for DeepSeek Harness: Google/Bing/DuckDuckGo via the local ego-browser plus keyless HTTP engines, with priority fallback and a live settings page.",
   "keywords": [
     "deepseek-harness",
     "dsh",
     "dsh-plugin",
     "web-search",
     "google",
+    "bing",
+    "duckduckgo",
     "ego-browser",
     "browser-automation"
   ],
@@ -24,23 +26,40 @@
   "main": "index.js",
   "exports": {
     ".": "./index.js",
+    "./client": "./client.js",
     "./locale/*.json": "./locale/*.json",
     "./icon": "./icon.svg"
   },
   "files": [
     "index.js",
+    "engines.js",
     "ego-task.mjs",
+    "client.js",
     "cordis.patch.yml",
     "locale",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "README.zh-TW.md",
+    "CONTRIBUTING.md"
   ],
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.18.5"
+  },
   "engines": {
     "node": ">=20"
   },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
     }
   }
 }

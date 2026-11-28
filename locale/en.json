@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Google search via ego-browser",
-    "description": "Searches Google in your local ego-browser, returns the organic results, and closes the tab automatically. Installing this bundle makes it the default web_search provider, replacing the official DeepSeek search. Requires ego-browser (ego lite) to be installed; if Google shows a CAPTCHA, pass the check in ego-browser manually and retry."
+    "title": "Multi-engine web search (ego-browser)",
+    "description": "Ordered, automatically falling-back web search. Google/Bing/DuckDuckGo run in your local ego-browser; keyless HTTP engines (Wikipedia, Hacker News, npm, SearXNG) and optional API-key engines (Exa, Brave) follow on failure. Set the engine priority in this plugin's settings. Installing this bundle makes it the default web_search provider."
   }
 }

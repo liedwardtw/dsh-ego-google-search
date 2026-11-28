@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "ego-browser Google 搜索",
-    "description": "通过本机 ego-browser 打开 Google 搜索，返回自然搜索结果后自动关闭分页。安装此 bundle 后会成为默认 web_search 搜索服务，取代官方 DeepSeek 搜索。需要已安装 ego-browser（ego lite）；若 Google 弹出验证码，请在 ego-browser 中手动通过后重试。"
+    "title": "透過 ego-browser 的多引擎網路搜尋",
+    "description": "具優先順序、失敗自動備援的網路搜尋。Google／Bing／DuckDuckGo 由本機 ego-browser 執行；失敗時接著使用免金鑰 HTTP 引擎（Wikipedia、Hacker News、npm、SearXNG），以及需 API 金鑰的引擎（Exa、Brave）。請在此外掛設定頁調整引擎優先順序。安裝後即成為預設 web_search 提供者。"
   }
 }
