@@ -9,7 +9,7 @@
  */
 import { Buffer } from 'node:buffer'
 
-const UA = 'dsh-ego-google-search/2.1 (+https://github.com/liedwardtw/search-api)'
+const UA = 'dsh-ego-google-search/2.1 (+https://github.com/liedwardtw/dsh-ego-google-search)'
 
 export function classified(code, message) {
   const error = new Error(message)

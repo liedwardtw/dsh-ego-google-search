@@ -42,13 +42,13 @@ dsh-ego-google-search
 
 或直接叫 agent：「安裝插件 `dsh-ego-google-search@2.0.0`」。
 
-**由 GitHub：** 改輸入 `github:liedwardtw/search-api`（需 Git）。可用
-`github:liedwardtw/search-api#<commit-sha>` 鎖定版本。
+**由 GitHub：** 改輸入 `github:liedwardtw/dsh-ego-google-search`（需 Git）。可用
+`github:liedwardtw/dsh-ego-google-search#<commit-sha>` 鎖定版本。
 
 **由複製專案：**
 
 ```sh
-git clone https://github.com/liedwardtw/search-api.git
+git clone https://github.com/liedwardtw/dsh-ego-google-search.git
 ```
 
 再到 **Plugins → Add plugin → 本機目錄** 選擇該資料夾（絕對路徑）。

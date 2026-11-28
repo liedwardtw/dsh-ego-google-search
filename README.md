@@ -51,13 +51,13 @@ dsh-ego-google-search
 
 or tell your agent: *“install the plugin bundle `dsh-ego-google-search@2.0.0`”*.
 
-**From GitHub:** paste `github:liedwardtw/search-api` instead (requires Git).
-Pin an exact revision with `github:liedwardtw/search-api#<commit-sha>`.
+**From GitHub:** paste `github:liedwardtw/dsh-ego-google-search` instead (requires Git).
+Pin an exact revision with `github:liedwardtw/dsh-ego-google-search#<commit-sha>`.
 
 **From a clone:**
 
 ```sh
-git clone https://github.com/liedwardtw/search-api.git
+git clone https://github.com/liedwardtw/dsh-ego-google-search.git
 ```
 
 then **Plugins → Add plugin → local directory** and pick the cloned folder

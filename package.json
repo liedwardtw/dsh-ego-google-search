@@ -13,13 +13,13 @@
     "ego-browser",
     "browser-automation"
   ],
-  "homepage": "https://github.com/liedwardtw/search-api#readme",
+  "homepage": "https://github.com/liedwardtw/dsh-ego-google-search#readme",
   "bugs": {
-    "url": "https://github.com/liedwardtw/search-api/issues"
+    "url": "https://github.com/liedwardtw/dsh-ego-google-search/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/liedwardtw/search-api.git"
+    "url": "git+https://github.com/liedwardtw/dsh-ego-google-search.git"
   },
   "license": "MIT",
   "type": "module",

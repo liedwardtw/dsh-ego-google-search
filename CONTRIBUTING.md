@@ -66,7 +66,7 @@ The npm package name is `dsh-ego-google-search` (unscoped → public).
    `dsh-ego-google-search` through DSH **Plugins → Add plugin**, open the
    plugin settings to confirm the card renders, and run a `web_search`.
 
-GitHub installs (`github:liedwardtw/search-api`) track the default branch, so
+GitHub installs (`github:liedwardtw/dsh-ego-google-search`) track the default branch, so
 push before announcing a release. Remember to force-refresh npmmirror after a
 publish (`PUT https://registry.npmmirror.com/-/package/dsh-ego-google-search/syncs`
 with `{"force":true,"skipDependencies":true}`) — it otherwise serves stale
