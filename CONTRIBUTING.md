@@ -37,7 +37,14 @@ Requires ego-browser installed locally. From the workspace root:
 ```sh
 node test/test-provider.mjs   # one real search through the default chain
 node test/test-engines.mjs    # each HTTP/browser engine + priority fallback + all-fail
+node test/smoke-client.mjs    # settings card: module shape, both slot seats, render tree
 ```
+
+`smoke-client.mjs` needs no browser and no GUI session: it stubs React, the slot
+service and the config-form controller, loads `client.js`, and prints the
+registration keys plus the element tree the card produces. Use it after any
+`client.js` change — it catches load-time and render-time errors that would
+otherwise only show up as an empty settings page.
 
 Note: `@deepseek-ai/schemastery` must resolve from the workspace for these
 tests (in a dev checkout it is hoisted from the DSH profile's `node_modules`).
